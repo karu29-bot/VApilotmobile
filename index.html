@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#5c1935" />
-    <title>Happy Monthsary, Baby Ko!</title>
+    <title>Happy Birthday, Baby Ko!</title>
     <style>
       :root {
         --wine: #5c1935;
@@ -21,7 +21,7 @@
       body {
         margin: 0;
         color: var(--ink);
-        background: var(--blush);
+        background: radial-gradient(circle at 10% 20%, #ffe4eb, transparent 30%), radial-gradient(circle at 90% 55%, #fff0d9, transparent 30%), var(--blush);
         font-family: Georgia, "Times New Roman", serif;
         overflow-x: hidden;
       }
@@ -64,7 +64,7 @@
         grid-auto-rows: 78px;
         gap: 14px;
       }
-      .photo { overflow: hidden; position: relative; border-radius: 22px; box-shadow: var(--shadow); background: var(--rose); }
+      .photo { margin: 0; border: 5px solid #fffaf7; overflow: hidden; position: relative; border-radius: 22px; box-shadow: var(--shadow); background: var(--rose); }
       .photo::after { content: "♡"; position: absolute; right: 13px; bottom: 8px; color: white; font: 1.65rem/1 Arial; opacity: 0; transform: translateY(8px); transition: .25s ease; text-shadow: 0 1px 6px rgba(0,0,0,.35); }
       .photo:hover::after { opacity: 1; transform: translateY(0); }
       .photo img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .6s ease; }
@@ -129,18 +129,18 @@
   <body>
     <header class="hero">
       <div class="hero-content">
-        <p class="eyebrow">For my favorite person</p>
-        <h1>Happy Monthsary,<em>Baby Ko!</em></h1>
-        <p class="hero-subtitle">One month closer to two beautiful years — and still choosing you, every single day. ♡</p>
-        <a class="scroll-cue" href="#memories">Open your little surprise <span></span></a>
+        <p class="eyebrow">A little birthday surprise for you</p>
+        <h1>Happy Birthday,<em>Baby Ko!</em></h1>
+        <p class="hero-subtitle">Today is all about celebrating you, my love — my favorite person and my happiest place. ♡</p>
+        <a class="scroll-cue" href="#memories">Unwrap your surprise <span></span></a>
       </div>
     </header>
 
     <main>
       <section id="memories" aria-labelledby="memories-title">
         <div class="section-heading">
-          <span class="kicker">Our little moments</span>
-          <h2 id="memories-title">A gallery of us</h2>
+          <span class="kicker">Our favorite memories</span>
+          <h2 id="memories-title">Every moment with you</h2>
         </div>
         <div class="gallery">
           <figure class="photo"><img src="assets/memory-01.jpg" alt="A sweet selfie together" /></figure>
@@ -155,22 +155,23 @@
 
       <section class="letter-wrap" aria-labelledby="letter-title">
         <article class="letter">
-          <span class="kicker">A note from my heart</span>
+          <span class="kicker">A birthday letter, just for you</span>
           <h2 id="letter-title">To my baby ko,</h2>
-          <p>Lagi mo pong tatandaan na mahal na mahal kita. Thank you so much sa lahat ng sakripisyo, effort, at pagtitiis na ginagawa mo para sa relationship natin. Hindi madali minsan, pero sobrang na-appreciate ko lahat ng ginagawa mo para mag-work tayo.</p>
-          <p>I’m really grateful na tayo pa rin hanggang ngayon, at biruin mo, isang buwan na lang at two years na tayo. Ang bilis ng panahon, pero sa bawat araw na lumilipas, mas lalo lang akong nagiging sigurado sa’yo. Sana mas tumagal pa tayo—hindi lang basta taon, kundi panghabambuhay—at sabay nating matupad lahat ng pangarap natin sa buhay. Praying na maabot mo lahat ng goals mo ngayon, at syempre, sana lagi akong kasama sa bawat chapter at success ng buhay mo.</p>
-          <p>Thank you for everything, love. Honestly, hindi ko na alam ang gagawin ko kung mawawala ka pa sa akin. Sobrang nasanay na ako na nandiyan ka lagi sa tabi ko, kaya no choice ka na—magtiis ka na lang din sa akin! At pangako, magtitiis din ako sa mood swings mo kahit gaano pa ka-intense ’yan, basta magkasama tayo.</p>
-          <p class="signoff">I love you so much, baby ko. Happy monthsary po ulit! ♡</p>
+          <p>Happy birthday, baby ko! Today, I’m celebrating the most beautiful blessing in my life: you. Lagi mo pong tatandaan na mahal na mahal kita, at sobrang grateful ako na nakilala kita at naging bahagi ka ng buhay ko.</p>
+          <p>Thank you sa pagmamahal, pag-unawa, at lahat ng effort na binibigay mo sa atin. Salamat sa bawat tawanan, lambing, at kahit sa mga simpleng sandali na nagiging espesyal dahil kasama kita. You make my days brighter just by being you.</p>
+          <p>On your birthday, I pray na matupad lahat ng pangarap mo, maabot mo ang bawat goal mo, at mapalibutan ka ng happiness and love na deserve na deserve mo. Sa bawat bagong chapter, sana alam mong nandito lang ako—cheering you on, holding your hand, and loving you through it all.</p>
+          <p>Enjoy your special day, love. Deserve mo ang lahat ng magagandang bagay sa mundo. Sana makagawa pa tayo ng maraming memories, magkasama sa mga adventures, at ipagdiwang ang marami pang birthdays together.</p>
+          <p class="signoff">Happy birthday ulit, baby ko. I love you so much, today and always! ♡</p>
         </article>
       </section>
 
       <section class="surprise" aria-labelledby="surprise-title">
         <div class="surprise-card">
           <span class="kicker" style="color:#ffd4de">One more thing...</span>
-          <h2 id="surprise-title">A tiny promise</h2>
-          <p>Tap the button, love.</p>
-          <button class="love-button" id="love-button" type="button">Open my promise ♡</button>
-          <p id="secret" aria-live="polite">I’ll keep choosing you in every version of tomorrow. Your dreams are my prayers too — and I hope I get to hold your hand through every win, every hard day, and every beautiful chapter ahead.</p>
+          <h2 id="surprise-title">A birthday wish for you</h2>
+          <p>Make a wish, baby ko.</p>
+          <button class="love-button" id="love-button" type="button">Open your birthday wish ♡</button>
+          <p id="secret" aria-live="polite">May this year bring you the sweetest surprises, beautiful opportunities, and countless reasons to smile. Whatever comes, I hope I get to be right beside you, loving you through every chapter. Happy birthday, my love! ♡</p>
         </div>
       </section>
     </main>
