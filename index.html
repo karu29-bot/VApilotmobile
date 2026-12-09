@@ -58,6 +58,16 @@
       .kicker { color: var(--berry); font-family: Arial, sans-serif; font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
       h2 { margin: .6rem 0 0; color: var(--wine); font-size: clamp(2.3rem, 6vw, 4.4rem); font-weight: 500; line-height: 1; }
 
+      .memory-envelope { max-width: 780px; margin: 0 auto; }
+      .memory-envelope summary { cursor: pointer; list-style: none; text-align: center; padding: 3rem 1.5rem; border: 1px solid #e9bbc6; border-radius: 24px; background: linear-gradient(145deg, #fff8f5, #f6d9df); box-shadow: var(--shadow); color: var(--wine); }
+      .memory-envelope summary::-webkit-details-marker { display: none; }
+      .memory-envelope summary:focus-visible { outline: 3px solid var(--berry); outline-offset: 5px; }
+      .envelope-icon { display: block; font-size: 4rem; line-height: 1; margin-bottom: 1rem; }
+      .envelope-title { display: block; font-size: clamp(1.5rem, 4vw, 2.3rem); }
+      .envelope-hint { display: block; font-family: Arial, sans-serif; font-size: .8rem; letter-spacing: .08em; margin-top: .8rem; }
+      .memory-envelope[open] { max-width: none; }
+      .memory-envelope[open] summary { padding: 1.5rem; margin-bottom: 2rem; }
+      .memory-envelope[open] .envelope-icon { font-size: 2rem; }
       .gallery {
         display: grid;
         grid-template-columns: repeat(12, 1fr);
@@ -142,7 +152,7 @@
           <span class="kicker">Our favorite memories</span>
           <h2 id="memories-title">Every moment with you</h2>
         </div>
-        <div class="gallery">
+        <details class="memory-envelope"><summary><span class="envelope-icon" aria-hidden="true">💌</span><span class="envelope-title">A little envelope of us</span><span class="envelope-hint">Tap to open our memories ♡</span></summary><div class="gallery">
           <figure class="photo"><img src="assets/memory-01.jpg" alt="A sweet selfie together" /></figure>
           <figure class="photo"><img src="assets/memory-02.jpg" alt="A playful moment together" /></figure>
           <figure class="photo"><img src="assets/memory-03.jpg" alt="A cozy selfie of the two of us" /></figure>
@@ -150,7 +160,7 @@
           <figure class="photo"><img src="assets/memory-05.jpg" alt="A relaxed photo of us" /></figure>
           <figure class="photo"><img src="assets/memory-06.jpg" alt="A smiling selfie together" /></figure>
           <figure class="photo"><img src="assets/memory-07.jpg" alt="A date-night photo of us" /></figure>
-        </div>
+        </div></details>
       </section>
 
       <section class="letter-wrap" aria-labelledby="letter-title">
